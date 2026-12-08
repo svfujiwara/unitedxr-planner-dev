@@ -33,7 +33,7 @@
       print: '印刷', ics: 'カレンダー(.ics)に書き出す', share: '予定のバックアップ(リンク)', copy: 'コピー', copied: 'コピーしました', copyFail: '選択して手動でコピーしてください',
       shareHelp: 'このリンクは予定のコピーです。二人の同期とは別物で、開いた端末では「その人自身の予定」だけが変わります(相手の予定には入りません)。取り込む前に確認が出ます。',
       clearAll: 'すべて解除', cleared: '参加予定をすべて解除しました', undo: '元に戻す', undone: '元に戻しました',
-      sumConf: '⚠ かち合い %c 組・移動に注意 %t 件', sumOk: '✓ かち合いはありません', free: '空き %m 分',
+      sumConf: '', sumPairs: 'かち合い %c 組', sumTravel: '移動に注意 %t 件', sumOk: '✓ かち合いはありません', free: '空き %m 分',
       shareNone: '共有リンクから読み取れる予定がありませんでした', shareTitle: '予定のバックアップのリンクです(%n件)。取り込んでも変わるのは、あなた(自分)の予定だけで、相手の予定には入りません', shareUnknown: '(読み取れなかった %n 件は無視しました)', shareMerge: 'あなたの予定に加える', shareReplace: '置き換える(いまの %n 件は消えます)', shareView: '中身を見る', shareIgnore: '取り込まない(そのまま)',
       shareMerged: '共有された予定を追加しました(計 %n 件)', shareReplaced: '共有された予定に置き換えました(計 %n 件)',
       theme: 'テーマ', themeAuto: '自動', themeLight: 'ライト', themeDark: 'ダーク', lang: '言語',
@@ -46,13 +46,13 @@
       selected: '選択中', conflictBadge: 'かち合い', travelBadge: '移動注意',
       titleShort: 'UnitedXR 2026', allShort: '全日', navDuo: '二人', navMine: '私の予定', navMenu: 'メニュー', navAria: '表示の切り替え', duoTitle: '二人の予定',
       now: 'いま', nowLive: '進行中', nowNext: '次', nowIn: 'あと%u', nowTill: '〜%t', nowNone: '次の予定はありません', nowEmpty: '予定を選ぶと「次」が出ます', nowBefore: '開幕まで あと%d日', nowAfter: '会期は終了しました', nowBetween: '会期外です',
-      nowOutToast: '会期外です。ブリュッセルはいま %d %t です(会期は 12/7〜9)', nowLineAria: 'ブリュッセルの現在時刻 %t', cnt: '件', removedNote: '公式の日程から削除された予定があり、参加予定から外しました(%n件): %t', hintPlus: '丸い「＋」を押すと参加予定に入ります。横にスクロールすると他の会場が見えます。★ は R&D のおすすめです。', legendBands: '左の時刻の帯: 青=自分の予定の時間、線=相手(%w)の予定の時間。「一緒」=同じ枠、「別行動」=重なる別の枠。', syncShort_ok_: '', syncShort_ok: '共有中', syncShort_pending: '未送信', syncShort_offline: '圏外', syncShort_error: '異常', syncShort_wait: '接続中', syncShort_off: '', duoIdle: '%w はいま予定なし・次は', nowLocal: '現地', nowLiveFull: 'いま進行中', clockZone: 'ブリュッセル', clockBefore: 'あと%d日', clockAfter: '終了', nowJump: 'いまの位置へ移動',
+      nowOutToast: '会期外です。ブリュッセルはいま %d %t です(会期は 12/7〜9)', nowLineAria: 'ブリュッセルの現在時刻 %t', cnt: '件', peerAway: '%w は %t %r', removedNote: '公式の日程から削除された予定があり、参加予定から外しました(%n件): %t', hintPlus: '丸い「＋」を押すと参加予定に入ります。横にスクロールすると他の会場が見えます。★ は R&D のおすすめです。', legendBands: '左の時刻の帯: 青=自分の予定の時間、線=相手(%w)の予定の時間。「一緒」=同じ枠、「別行動」=重なる別の枠。', syncShort_ok_: '', syncShort_ok: '共有中', syncShort_pending: '未送信', syncShort_offline: '圏外', syncShort_error: '異常', syncShort_wait: '接続中', syncShort_off: '', duoIdle: '%w はいま予定なし・次は', nowLocal: '現地', nowLiveFull: 'いま進行中', clockZone: 'ブリュッセル', clockBefore: 'あと%d日', clockAfter: '終了', nowJump: 'いまの位置へ移動',
       whoTitle: 'あなたは誰ですか?', whoLead: 'F と N は、二人の予定を見分けるための印です(イニシャルだけ)。相手が N なら、あなたは F を選びます。この端末に記憶され、あとからいつでも切り替えられます。', whoLater: '1人で使う(あとで決める)', whoSet: '%w として使います', whoBadgeAria: '自分は %w(押すと切り替え)', whoUnsetAria: '自分は誰か選ぶ', whoHow: '「＋ 参加」で参加予定に入ります。題を押すと全文・登壇者・公式リンクが開きます。時刻はブリュッセル現地時間です。',
       roomTitle: '二人で共有', roomHint: '相手の予定をここに出すには、共有ルームを作って相手を招待します。', roomCreateShort: '共有ルームを作る', roomLead: '二人の予定が自動で同期されています。サーバーに保存されるのは、選んだセッションの番号と F / N の印だけです。自分が F か N かは、メニューの「あなたは誰ですか?」でいつでも切り替えられます。', roomCreate: '共有ルームを作る', roomInvite: '招待リンクをコピー', roomSend: '招待リンクを送る', roomInviteHelp: 'リンクを知っている人は誰でもこのルームに入れます。二人以外には送らないでください。', roomLeave: 'この端末の共有をやめる', roomLeft: '共有をやめました(予定はこの端末に残ります)', roomNoServer: '二人共有はまだ始まっていません。開始リンク(または QR)を開くと始まります。一人用ではそのまま使えます。', epSwitchConfirm: '共有サーバーの場所が、いまのものと違うリンクです。切り替えると、予定の送り先が変わります。信頼できる相手のリンクのときだけ続けてください。切り替えますか?', roomSwitchConfirm: 'いまの共有ルームから、リンクの共有ルームへ切り替えます。よろしいですか?(いまの部屋の予定はこの端末に残りますが、もう同期されません)', setupDone: '二人共有の設定を取り込みました', syncDenied: 'アクセスコードが合いません。開始リンクを開き直してください。', statusNone: '二人共有はまだ始まっていません。開始リンク(または QR)を開いてください。', statusWho: '自分が F か N かを選ぶと、共有が始まります。', statusError: '共有サーバーに届いていません。通信を確かめるか、開始リンクを開き直してください。', startedAs: '%w として、二人共有を始めました', sharedNote: '参加予定に追加しました。相手の画面にも数秒で出ます', syncNone: '共有なし', roomJoined: '共有ルームに接続しました', copiedInvite: '招待リンクをコピーしました', roomYou: '自分',
       syncOk: '同期済み', syncPending: '未送信', syncOffline: 'オフライン', syncError: '接続エラー', syncWait: '接続中', syncOff: '共有なし',
       duoNone: '共有ルームを作るか、招待リンクを開くと、二人の予定がここに並びます。', duoEmpty: 'まだ誰も参加予定を選んでいません。', together: '一緒', apart: '別行動', onlyW: '%w だけ', duoNow: 'いまの二人', whoUsed: '相手が使っている印', duoStale: '通信できていません。相手の予定は %h 時点の内容です(現地時間)。',  duoAt: '%w はいま', duoNextOf: '%w は次', duoNothing: '予定なし', duoLead: '同じ枠なら「一緒」、重なる別の枠なら「別行動」です。',
       menuTitle: 'メニュー', filtersTitle: '検索・絞り込み', showResults: '%n 件を見る', menuRecs: '★ おすすめ一覧を開く', helpTitle: '使い方・凡例', done: '閉じる', display: '表示', sheetClose: '閉じる',
-      privNote2: '共有ルームを使うときだけ、選んだセッションの番号と F / N の印が共有サーバー(Cloudflare)に送られます。', peerUpdated: '%w の予定が更新されました', peerAdded: '%w が %t を選びました', bandHelp: '時間割の帯: 青=自分の予定が決まっている時間、赤の斜線(⚠)=自分の予定どうしが重なっている時間、破線=相手の時間。時刻軸の「一緒」=同じ枠、「別行動」=重なる別の枠。決まった時間帯の、選んでいない他会場の枠は薄く表示します。', peerRemoved: '%w が %t を外しました', peerMany: '%w の予定が %n 件変わりました(%t ほか)', flowBtn: '二人の流れ', stNone: ''
+      privNote2: '共有ルームを使うときだけ、選んだセッションの番号と F / N の印が共有サーバー(Cloudflare)に送られます。', peerUpdated: '%w の予定が更新されました', peerAdded: '%w が %t を選びました', bandHelp: '相手の予定は、各枠のイニシャルの印と、会場見出しの件数で分かります。', peerRemoved: '%w が %t を外しました', peerMany: '%w の予定が %n 件変わりました(%t ほか)', flowBtn: '二人の流れ', stNone: ''
     },
     en: {
       title: 'UnitedXR Europe 2026 Planner', subtitle: '7–9 Dec · Brussels (times are local)',
@@ -77,7 +77,7 @@
       print: 'Print', ics: 'Export to calendar (.ics)', share: 'Share link', copy: 'Copy', copied: 'Copied', copyFail: 'Select the text and copy it manually',
       shareHelp: 'Whoever opens this link can review it and then import it into their own plan (no server involved).',
       clearAll: 'Remove all', cleared: 'Removed all sessions from your plan', undo: 'Undo', undone: 'Undone',
-      sumConf: '⚠ %c clash(es), %t walking warning(s)', sumOk: '✓ No clashes', free: '%m min free',
+      sumConf: '', sumPairs: '%c clash(es)', sumTravel: '%t walking warning(s)', sumOk: '✓ No clashes', free: '%m min free',
       shareNone: 'No readable sessions in the shared link', shareTitle: 'This is a plan backup link (%n session(s)). Importing changes only YOUR plan; it does not go into the other person\'s plan', shareUnknown: '(%n unreadable item(s) ignored)', shareMerge: 'Add to my plan', shareReplace: 'Replace my plan (%n current will be lost)', shareView: 'See contents', shareIgnore: 'Ignore',
       shareMerged: 'Shared sessions added (%n total)', shareReplaced: 'Replaced with the shared plan (%n total)',
       theme: 'Theme', themeAuto: 'Auto', themeLight: 'Light', themeDark: 'Dark', lang: 'Language',
@@ -90,13 +90,13 @@
       selected: 'Selected', conflictBadge: 'Clash', travelBadge: 'Walk',
       titleShort: 'UnitedXR 2026', allShort: 'All', navDuo: 'Together', navMine: 'My plan', navMenu: 'Menu', navAria: 'Switch view', duoTitle: 'Our plans',
       now: 'Now', nowLive: 'Live', nowNext: 'Next', nowIn: 'in %u', nowTill: 'until %t', nowNone: 'Nothing planned next', nowEmpty: 'Pick sessions and the next one shows here', nowBefore: 'Starts in %d day(s)', nowAfter: 'The event has ended', nowBetween: 'Outside the event',
-      nowOutToast: 'Outside the event. It is %d %t in Brussels (event: 7–9 Dec)', nowLineAria: 'Current time in Brussels %t', cnt: '', removedNote: 'Sessions removed from the official agenda were dropped from your plan (%n): %t', hintPlus: 'Press the round "+" to add a session. Scroll sideways for other venues. ★ marks the R&D picks.', legendBands: 'Bands by the time axis: blue = your time, line = the other person (%w). "Together" = same session, "Apart" = overlapping different sessions.', syncShort_ok_: '', syncShort_ok: 'Synced', syncShort_pending: 'Unsent', syncShort_offline: 'Offline', syncShort_error: 'Error', syncShort_wait: '…', syncShort_off: '', duoIdle: '%w: nothing now · next', nowLocal: 'Local', nowLiveFull: 'In progress now', clockZone: 'Brussels', clockBefore: 'in %d d', clockAfter: 'ended', nowJump: 'Jump to now',
+      nowOutToast: 'Outside the event. It is %d %t in Brussels (event: 7–9 Dec)', nowLineAria: 'Current time in Brussels %t', cnt: '', peerAway: '%w at %t %r', removedNote: 'Sessions removed from the official agenda were dropped from your plan (%n): %t', hintPlus: 'Press the round "+" to add a session. Scroll sideways for other venues. ★ marks the R&D picks.', legendBands: 'Bands by the time axis: blue = your time, line = the other person (%w). "Together" = same session, "Apart" = overlapping different sessions.', syncShort_ok_: '', syncShort_ok: 'Synced', syncShort_pending: 'Unsent', syncShort_offline: 'Offline', syncShort_error: 'Error', syncShort_wait: '…', syncShort_off: '', duoIdle: '%w: nothing now · next', nowLocal: 'Local', nowLiveFull: 'In progress now', clockZone: 'Brussels', clockBefore: 'in %d d', clockAfter: 'ended', nowJump: 'Jump to now',
       whoTitle: 'Who are you?', whoLead: 'A mark to tell your two plans apart (initial only, remembered on this device). You can switch any time.', whoLater: 'Decide later', whoSet: 'Using as %w', whoBadgeAria: 'I am %w (press to switch)', whoUnsetAria: 'Choose who you are', whoHow: 'Press "Join" to add a session. Open a title for the full text, speakers and the official link. Times are Brussels local time.',
       roomTitle: 'Share with each other', roomHint: 'To see the other person\'s plan here, create a shared room and invite them.', roomCreateShort: 'Create shared room', roomLead: 'Your two plans sync automatically. Only the numbers of the sessions you pick and your F / N mark are stored on the server. You can switch between F and N any time in the menu.', roomCreate: 'Create a shared room', roomInvite: 'Copy invite link', roomSend: 'Send invite link', roomInviteHelp: 'Anyone with the link can join this room. Send it to the two of you only.', roomLeave: 'Stop sharing on this device', roomLeft: 'Stopped sharing (your plan stays on this device)', roomNoServer: 'Sharing has not started. Open the start link (or QR) to begin. Solo use works as is.', epSwitchConfirm: 'This link points to a different sync server, so your plan would be sent elsewhere. Continue only if you trust the sender. Switch?', roomSwitchConfirm: 'Switch from the current shared room to the one in this link? (Your current plan stays on this device but will no longer sync.)', setupDone: 'Sharing is set up', syncDenied: 'The access code does not match. Open the start link again.', statusNone: 'Two-person sharing has not started. Open the start link (or QR).', statusWho: 'Choose whether you are F or N to start sharing.', statusError: 'Cannot reach the sync server. Check your connection or open your start link again.', startedAs: 'Sharing started as %w', sharedNote: 'Added. It appears on the other person\'s screen within seconds', syncNone: 'Not shared', roomJoined: 'Connected to the shared room', copiedInvite: 'Invite link copied', roomYou: 'You',
       syncOk: 'Synced', syncPending: 'Unsent', syncOffline: 'Offline', syncError: 'Connection error', syncWait: 'Connecting', syncOff: 'Not shared',
       duoNone: 'Create a shared room or open an invite link to see both plans here.', duoEmpty: 'Nobody has picked sessions yet.', together: 'Together', apart: 'Apart', onlyW: 'Only %w', duoNow: 'Right now', whoUsed: 'In use on another device', duoStale: 'Not connected. The other plan is as of %h (local time).',  duoAt: '%w is at', duoNextOf: '%w next', duoNothing: 'Nothing planned', duoLead: 'The same session = together; overlapping different sessions = apart.',
       menuTitle: 'Menu', filtersTitle: 'Search & filters', showResults: 'Show %n', menuRecs: 'Open the ★ picks list', helpTitle: 'Help & legend', done: 'Close', display: 'Display', sheetClose: 'Close',
-      privNote2: 'Only when you use a shared room, the numbers of your picked sessions and your F / N mark are sent to the sync server (Cloudflare).', peerUpdated: '%w updated their plan', peerAdded: '%w picked %t', bandHelp: 'Bands on the timetable: blue = your time is taken; red hatch (⚠) = your own sessions overlap; dashed = the other person\'s time. Time axis: "Together" = same session, "Apart" = different overlapping sessions. Sessions you have not picked in a taken slot are shown faded.', peerRemoved: '%w dropped %t', peerMany: '%w changed %n sessions (%t and more)', flowBtn: 'Our day', stNone: ''
+      privNote2: 'Only when you use a shared room, the numbers of your picked sessions and your F / N mark are sent to the sync server (Cloudflare).', peerUpdated: '%w updated their plan', peerAdded: '%w picked %t', bandHelp: 'The other person\'s picks show as their initial on each session and a count on the venue header.', peerRemoved: '%w dropped %t', peerMany: '%w changed %n sessions (%t and more)', flowBtn: 'Our day', stNone: ''
     }
   };
   var WD = { ja: ['日', '月', '火', '水', '木', '金', '土'], en: ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'] };
@@ -145,7 +145,7 @@
   function membership(s) { var o = {}; if (!duoOn()) return o; o[who] = sel.has(s.id); o[otherOf(who)] = peer.ids.has(s.id); return o; }
   function pbs(s, withLabel) {
     var m = membership(s), l = PEOPLE.filter(function (w) { return m[w]; });
-    if (!l.length) return null;
+    if (!l.length || !m[otherOf(who)]) return null;   // 自分だけの枠は印を出さない(✓ で分かる)。相手が関わるときだけ
     var both = l.length === 2, kids = l.map(function (w) { return h('span', { class: 'pb pb-' + w, 'aria-hidden': 'true', text: w }); });
     if (withLabel && both) kids.push(h('span', { class: 'pb-t pb-both', 'aria-hidden': 'true', text: t('together') }));
     return h('span', { class: 'pbs' + (both ? ' is-both' : ''), role: 'img', 'aria-label': both ? t('together') + ': ' + l.join(', ') : l[0] + ' ' + t('joined') }, kids);
@@ -245,8 +245,11 @@
   function renderSync() {
     var el = $('sync'); if (!el) return;
     if (!canShare() || !roomKey) { el.replaceChildren(); el.hidden = true; return; }
+    var st = who ? sync.status : 'off';
+    if (st === 'ok') { el.replaceChildren(); el.hidden = true; return; }   // うまくいっているときは出さない(問題のときだけ)
     el.hidden = false;
-    var st = who ? sync.status : 'off', label = t({ ok: 'syncOk', pending: 'syncPending', offline: 'syncOffline', error: 'syncError', wait: 'syncWait', off: 'syncOff' }[st]);
+    st = who ? sync.status : 'off';
+    var  label = t({ ok: 'syncOk', pending: 'syncPending', offline: 'syncOffline', error: 'syncError', wait: 'syncWait', off: 'syncOff' }[st]);
     el.replaceChildren(h('button', { type: 'button', class: 'sync-b', 'data-s': st, 'data-act': 'menu', 'aria-label': t('roomTitle') + ': ' + label }, h('i', { class: 'sync-dot', 'aria-hidden': 'true' }), h('span', { text: label }), h('em', { class: 'sync-s', 'aria-hidden': 'true', text: t('syncShort_' + st) })));
   }
 
@@ -324,7 +327,6 @@
     saveSel(); render();
     say(t(sel.has(id) ? 'joinedAdd' : 'joinedDel', { n: sel.size }) + ': ' + title(s));
     if (!sel.has(id)) toast(t('joinedDel', { n: sel.size }), function () { sel.add(id); saveSel(); render(); });
-    else if (roomOn() && who) toast(t('sharedNote'));
   }
   function setView(v) {
     state.view = v;
@@ -353,7 +355,7 @@
     return h('p', { class: 'spk', text: s.speakers.map(function (p) { return p.name + (p.company ? '(' + (p.job ? p.job + ', ' : '') + p.company + ')' : p.job ? '(' + p.job + ')' : ''); }).join(' / ') });
   }
   function whyText(s) { return s.why ? (state.lang === 'en' ? s.why.en : s.why.ja) : ''; }
-  function whyEl(s) { return s.star && s.why ? h('p', { class: 'why', lang: state.lang === 'en' ? 'en' : 'ja' }, h('b', { text: '★ ' + t('why') + ': ' }), whyText(s)) : null; }
+  function whyEl(s) { return s.star && s.why ? h('p', { class: 'why', lang: state.lang === 'en' ? 'en' : 'ja' }, h('b', { text: t('why') + ': ' }), whyText(s)) : null; }
   function excerpt(s) { return state.lang === 'en' ? s.desc : s.descJa; }
   function gcalLink(s, cls) {
     return h('a', { class: cls || 'btn', href: C.googleCalendarUrl(s, { roomLabel: roomLabel }), target: '_blank', rel: 'noopener noreferrer', 'data-gcal': s.id, 'aria-label': t('gcalAria', { t: title(s) }) }, t('gcal'), h('span', { 'aria-hidden': 'true', text: ' ↗' }));
@@ -417,7 +419,6 @@
     if (duo && roomOn() && (!sync.lastOk || Date.now() - sync.lastOk > 60000 || sync.status === 'offline' || sync.status === 'error')) root.classList.add('peer-stale');
     if (duo && (sync.status === 'offline' || sync.status === 'error')) { root.appendChild(h('p', { class: 'duo-stale', role: 'status', text: t('duoStale', { h: sync.lastOk ? C.hhmm(C.brusselsParts(sync.lastOk).min) : '--:--' }) })); }
     if (!sel.size) root.appendChild(h('p', { class: 'hint-line', text: t('hintPlus') }));
-    else if ((duo || peerToday.length) && store.get('uxr26.legendOff') !== '1') root.appendChild(h('p', { class: 'hint-line' }, h('span', { text: t('legendBands', { w: pw || '' }) }), h('button', { type: 'button', class: 'hint-x', 'data-act': 'legendoff', 'aria-label': t('introClose'), text: '✕' })));
     var head = h('div', { class: 'tt-head', style: 'grid-template-columns:' + cols }, h('div', { class: 'tt-corner' }));
     rooms.forEach(function (r) {
       var b = items.filter(function (s) { return s.room === r; })[0].bld;
@@ -430,17 +431,6 @@
     for (var m = min; m < max; m += 60) axis.appendChild(h('span', { style: 'top:' + ((m - min) * PX) + 'px', text: C.hhmm(m) }));
     var body = h('div', { class: 'tt-body', style: 'height:' + H + 'px;--hr:' + (60 * PX) + 'px' });
     var bodyGrid = h('div', { class: 'tt-cols', style: 'grid-template-columns:' + cols });
-    var bands = C.busyBands(dayS, sel, duo ? peer.ids : [], day), mineBands = bands.filter(function (b) { return b.kind !== 'peer'; });
-    bands = bands.filter(function (b) { return b.end > min && b.start < max; }).map(function (b) { return { start: Math.max(b.start, min), end: Math.min(b.end, max), kind: b.kind, ids: b.ids }; }); mineBands = bands.filter(function (b) { return b.kind !== 'peer'; });
-    bands.forEach(function (b) {
-      var top = (b.start - min) * PX, hh = Math.max(b.end - b.start, MIN_DUR) * PX, hasM = b.kind !== 'peer', hasP = b.kind === 'peer' || b.kind === 'together' || b.kind === 'apart';
-      axis.appendChild(h('div', { class: 'ax-band', 'aria-hidden': 'true', style: 'top:' + top + 'px;height:' + hh + 'px' },
-        hasM ? h('i', { class: 'ax-bar ax-mine' + (b.kind === 'clash' ? ' is-clash' : '') }) : null, hasP ? h('i', { class: 'ax-bar ax-peer pc-' + pw }) : null,
-        b.kind === 'peer' ? h('span', { class: 'pb pb-' + pw + ' ax-pb', text: pw }) : b.kind === 'mine' ? null : h('span', { class: 'ax-tag k-' + b.kind, text: b.kind === 'together' ? t('together') : b.kind === 'apart' ? t('apart') : '⚠' })));
-    });
-    bands.forEach(function (b) {
-      body.appendChild(h('div', { class: 'row-band rb-' + b.kind + (pw ? ' pc-' + pw : ''), 'aria-hidden': 'true', style: 'top:' + ((b.start - min) * PX) + 'px;height:' + (Math.max(b.end - b.start, MIN_DUR) * PX) + 'px' }));
-    });
     bodyGrid.appendChild(axis);
     items.filter(function (s) { return s.ops && !s.room; }).forEach(function (s) {
       body.appendChild(h('div', { class: 'band band-all', style: 'top:' + ((s.start - min) * PX) + 'px;height:' + ((s.end - s.start) * PX) + 'px', 'aria-hidden': 'true' }, h('span', { text: title(s) + ' ' + fmtRange(s) })));
@@ -455,15 +445,13 @@
         var s = p.s, on = sel.has(s.id), cf = analysis.conflicts[s.id], tv = analysis.travel[s.id];
         var hgt = Math.max(s.end - s.start, MIN_DUR) * PX - 2;
         var isLive = live.has(s.id), st = duo ? C.slotState(s.id, sel, peer.ids) : (on ? 'mine' : 'none'), stTxt = null, away = false;
-        var chip = duo && st !== 'peer' && st !== 'together' && hgt < 70 && p.lanes === 1 && C.peerAt(s, dayS, peer.ids).length > 0;
         if (duo && hgt >= 70 && p.lanes === 1) {
           if (st === 'together') stTxt = t('together');
-          else { var pa = C.peerAt(s, dayS, peer.ids); if (pa.length) { var rl2 = roomLabel(pa[0].room), q2 = rl2.search(/[(（]/); stTxt = pw + ' → ' + C.hhmm(pa[0].start) + ' ' + (q2 > 0 ? rl2.slice(0, q2) : rl2) + (pa.length > 1 ? ' +' + (pa.length - 1) : ''); away = true; } }
         }
-        col.appendChild(h('div', { class: 'slot tr' + (duo && st === 'together' ? ' st-together' : '') + (duo && st === 'peer' ? ' st-peer pc-' + pw : '') + (stTxt ? ' has-st' : '') + (!on && st !== 'peer' && !s.star && mineBands.some(function (b) { return s.start < b.end && b.start < s.end; }) ? ' dim' : '') + (sync.flash && sync.flash.has(s.id) ? ' peer-new' : '') + (s.star ? ' is-rec' : '') + (on ? ' is-sel' : '') + (isLive ? ' is-live' : '') + (cf ? ' has-conf' : '') + (tv ? ' has-travel' : '') + (hgt < 52 ? ' tight1' : hgt < 70 ? ' tight' : '') + (p.lanes > 1 ? ' lanes' : ''), 'data-id': s.id,
+        col.appendChild(h('div', { class: 'slot tr' + (duo && st === 'together' ? ' st-together' : '') + (duo && st === 'peer' ? ' st-peer' : '') + (stTxt ? ' has-st' : '') + (sync.flash && sync.flash.has(s.id) ? ' peer-new' : '') + (s.star ? ' is-rec' : '') + (on ? ' is-sel' : '') + (cf ? ' has-conf' : '') + (tv ? ' has-travel' : '') + (hgt < 52 ? ' tight1' : hgt < 70 ? ' tight' : '') + (p.lanes > 1 ? ' lanes' : ''), 'data-id': s.id,
           style: 'top:' + ((s.start - min) * PX) + 'px;height:' + hgt + 'px;left:calc(' + (p.lane * 100 / p.lanes) + '% + 2px);width:calc(' + (100 / p.lanes) + '% - 4px);--h:' + trackHue(s.track) },
           h('button', { type: 'button', class: 'slot-open', 'data-act': 'open', 'data-id': s.id },
-            h('span', { class: 'slot-t' }, s.star ? h('span', { class: 'rec-mark', text: (hgt >= 60 && p.lanes === 1) ? '★ ' + t('recShort') : '★' }) : null, isLive ? h('span', { class: 'live-mark', 'aria-hidden': 'true', text: '●' }) : null, isLive ? h('span', { class: 'sr-only', text: t('nowLive') + ' ' }) : null, C.hhmm(s.start) + (hgt >= 60 ? '–' + C.hhmm(s.end) : ''), (cf || tv) ? h('span', { class: 'warn-mark', text: '⚠' }) : null, pbs(s, false), chip ? h('span', { class: 'away-chip', text: pw + '→' }) : null),
+            h('span', { class: 'slot-t' }, s.star ? h('span', { class: 'rec-mark', text: (hgt >= 60 && p.lanes === 1) ? '★ ' + t('recShort') : '★' }) : null, isLive ? h('span', { class: 'sr-only', text: t('nowLive') + ' ' }) : null, C.hhmm(s.start) + (hgt >= 60 ? '–' + C.hhmm(s.end) : ''), (cf || tv) ? h('span', { class: 'warn-mark', text: '⚠' }) : null, pbs(s, false)),
             stTxt ? h('span', { class: 'slot-st' + (away ? ' away' : ''), text: stTxt }) : null,
             h('span', { class: 'slot-n', lang: state.lang === 'en' ? 'en' : 'ja', text: title(s) })),
           h('button', { type: 'button', class: 'tog tog-mini', 'data-act': 'tog', 'data-id': s.id, 'aria-pressed': on ? 'true' : 'false', 'aria-label': t('joinAria') + ': ' + title(s) },
@@ -514,7 +502,7 @@
     var nt = Object.keys(analysis.travel).length;
     var pairs = 0; Object.keys(analysis.conflicts).forEach(function (k) { pairs += analysis.conflicts[k].length; }); pairs = pairs / 2;
     root.appendChild(h('div', { class: 'mine-sum' }, h('p', { class: 'mine-n', text: t('mineN', { n: list.length }) }),
-      h('p', { class: 'mine-s ' + ((pairs || nt) ? 'bad' : 'good'), text: (pairs || nt) ? t('sumConf', { c: pairs, t: Math.round(nt / 2) }) : t('sumOk') })));
+      h('p', { class: 'mine-s ' + ((pairs || nt) ? 'bad' : 'good'), text: (pairs || nt) ? '⚠ ' + [pairs ? t('sumPairs', { c: pairs }) : '', nt ? t('sumTravel', { t: Math.round(nt / 2) }) : ''].filter(Boolean).join(' · ') : t('sumOk') })));
     tools.appendChild(h('div', { class: 'mine-actions no-print' },
       h('button', { type: 'button', class: 'btn', 'data-act': 'print', text: t('print') }),
       h('button', { type: 'button', class: 'btn', 'data-act': 'ics', text: t('ics') }),
@@ -584,7 +572,7 @@
         h('dl', { class: 'facts' },
           h('div', {}, h('dt', { text: t('when') }), h('dd', {}, fmtDate(s.date, true) + ' ' + fmtRange(s) + '(' + t('dur', { n: s.end - s.start }) + ')', h('span', { class: 'tz-note', text: t('localNote') + ' · ' + t('jst', { r: C.jstRange(s.start, s.end, state.lang) }) }))),
           h('div', {}, h('dt', { text: t('where') }), h('dd', { text: s.room ? roomLabel(s.room) + ' — ' + bldLabel(s.bld) : t('noRoom') }))),
-        s.star && s.why ? h('p', { class: 'd-why', lang: state.lang === 'en' ? 'en' : 'ja' }, h('b', { text: '★ ' + t('why') }), whyText(s)) : null,
+        s.star && s.why ? h('p', { class: 'd-why', lang: state.lang === 'en' ? 'en' : 'ja' }, h('b', { text: t('why') }), whyText(s)) : null,
         s.ops ? null : toggleBtn(s, 'tog-big'),
         s.ops ? null : h('p', { class: 'd-gcal' }, gcalLink(s, 'btn btn-wide')),
         warnEls(s, analysis),
@@ -646,7 +634,7 @@
     b.hidden = !show; if (!show) { b.replaceChildren(); return; }
     var today = nowFor(sel), kids = [];
     function chip(val, big, small, aria) {
-      return h('button', { type: 'button', class: 'dchip' + (today.dayIdx === val ? ' is-today' : ''), 'data-fk': 'day-' + val, 'aria-pressed': state.day === val ? 'true' : 'false', 'aria-label': aria,
+      return h('button', { type: 'button', class: 'dchip', 'data-fk': 'day-' + val, 'aria-pressed': state.day === val ? 'true' : 'false', 'aria-label': aria,
         onclick: function () { state.day = val; render(); } }, h('b', { text: big }), small ? h('small', { text: small }) : null);
     }
     if (state.view !== 'grid') kids.push(chip('all', t('allShort'), '', t('allDays')));
@@ -657,7 +645,7 @@
     var el = $('nowStrip');
     el.replaceChildren(h('button', { type: 'button', class: 'now-b', 'data-act': 'now', 'data-fk': 'now' },
       h('span', { class: 'now-l' }, icon('now'), h('b', { class: 'now-k' }), h('small', { class: 'now-z' }), h('b', { class: 'now-t' })),
-      h('span', { class: 'now-mid' }), h('span', { class: 'now-r' })),
+      h('span', { class: 'now-mid' }), h('span', { class: 'now-r' }), h('span', { class: 'now-chev', 'aria-hidden': 'true', text: '›' })),
       h('button', { type: 'button', class: 'flow-b', 'data-act': 'flow', 'data-fk': 'flow', hidden: true }));
   }
   function renderClock() {
@@ -784,6 +772,7 @@
     state.sheet = kind; if (opener) lastOpener = opener;
     if (!pushed) { try { history.pushState({ uxr: 1 }, ''); pushed = true; } catch (e) {} }
     renderSheet(); setInert(true); $('sheet').hidden = false; $('scrim').hidden = false;
+    if (kind === 'flow') { var nr = $('sheet').querySelector('[data-now]'); if (nr) $('sScroll').scrollTop = Math.max(0, nr.offsetTop - $('sScroll').offsetTop - 120); }
     var f = kind === 'filters' ? $('q') : $('sheet').querySelector('.who-opt') || $('sheetClose');
     if (kind === 'menu' || kind === 'flow') f = $('sheetClose');
     if (f) f.focus();
@@ -879,37 +868,19 @@
   }
 
   // ---------- 二人の予定(時間順の行。同じ枠=一緒、重なる別の枠=別行動) ----------
-  function personLine(w) {
-    var ns = nowFor(idsOf(w)), s, tail;
-    if (ns.ongoing.length) { s = byId[ns.ongoing[0]]; tail = t('nowTill', { t: C.hhmm(s.end) }); return { lead: t('duoAt', { w: w }), s: s, tail: tail, live: true }; }
-    if (ns.next) { s = byId[ns.next.id]; return { lead: t('duoIdle', { w: w }) + ' ' + (s.date === ns.info.date ? '' : fmtShort(s.date) + ' ') + C.hhmm(s.start), s: s, tail: (s.date === ns.info.date ? '' : fmtShort(s.date) + ' ') + C.hhmm(s.start) + ' · ' + t('nowIn', { u: C.fmtUntil(ns.next.mins, state.lang) }), live: false }; }
-    return { lead: t('duoAt', { w: w }), s: null, tail: t('duoNothing'), live: false };
-  }
   function duoItem(s) {
     var isLive = live.has(s.id);
     return h('div', { class: 'duo-item tr' + (isLive ? ' is-live' : '') + (s.star ? ' is-rec' : ''), 'data-sid': s.id, style: '--h:' + trackHue(s.track) },
-      h('span', { class: 'di-t', text: fmtRange(s) + (isLive ? ' · ' + t('nowLive') : '') }), h('span', { class: 'di-n', lang: state.lang === 'en' ? 'en' : 'ja', text: title(s) }), h('span', { class: 'di-r', text: where(s) }));
+      h('span', { class: 'di-t', text: fmtRange(s) }), isLive ? h('b', { class: 'di-live', text: t('nowLive') }) : null, h('span', { class: 'di-n', lang: state.lang === 'en' ? 'en' : 'ja', text: title(s) }), h('span', { class: 'di-r', text: where(s) }));
   }
   function duoView() {
     var root = h('div', { class: 'duo' });
     if (!duoOn()) { root.appendChild(h('div', { class: 'empty' }, h('p', { class: 'empty-t', text: t('duoTitle') }), h('p', { text: canShare() ? t('duoNone') : t('roomNoServer') }), canShare() ? h('p', {}, h('button', { type: 'button', class: 'btn btn-primary', 'data-act': 'menu', text: t('roomTitle') })) : null)); return root; }
     var F = idsOf('F'), N = idsOf('N');
-    var nowCard = h('div', { class: 'duo-now', role: 'group', 'aria-label': t('duoNow') });
-    var pls = PEOPLE.map(function (w) { return { w: w, pl: personLine(w) }; });
-    if (pls[0].pl.s && pls[1].pl.s && pls[0].pl.s.id === pls[1].pl.s.id && pls[0].pl.live === pls[1].pl.live) pls = [{ w: 'FN', pl: pls[0].pl, both: true }];
-    pls.forEach(function (x) {
-      var pl = x.pl, w = x.w;
-      nowCard.appendChild(h('div', { class: 'dn-row' + (pl.live ? ' is-live' : '') },
-        x.both ? h('span', { class: 'pbs', 'aria-hidden': 'true' }, h('span', { class: 'pb pb-F', text: 'F' }), h('span', { class: 'pb pb-N', text: 'N' })) : h('span', { class: 'pb pb-' + w, 'aria-hidden': 'true', text: w }),
-        h('span', { class: 'dn-body' }, h('span', { class: 'dn-lead', text: (x.both ? t('together') + ' · ' + (pl.live ? t('nowLive') : t('nowNext')) : pl.lead) + (!x.both && w === who ? '(' + t('roomYou') + ')' : '') }),
-          h('span', { class: 'dn-s', lang: state.lang === 'en' ? 'en' : 'ja', text: pl.s ? title(pl.s) : '' }), h('span', { class: 'dn-m', text: (pl.s ? where(pl.s) + ' · ' : '') + pl.tail }))));
-    });
-    if (sync.status === 'offline' || sync.status === 'error') root.appendChild(h('p', { class: 'duo-stale', role: 'status', text: t('duoStale', { h: sync.lastOk ? C.hhmm(C.brusselsParts(sync.lastOk).min) : '--:--' }) }));
-    root.appendChild(nowCard);
     var rows = C.duoRows(state.day === 'all' ? S : S.filter(function (s) { return s.day === state.day; }), F, N);
     if (!rows.length) { root.appendChild(h('div', { class: 'empty' }, h('p', { class: 'empty-t', text: t('duoEmpty' ) }), h('p', { text: t('noneHint') }))); return root; }
     root.appendChild(h('p', { class: 'duo-lead', text: t('duoLead') }));
-    var cur = -1, sec;
+    var cur = -1, sec, nowInfo = nowFor(sel).info, nowRowDone = false;
     rows.forEach(function (r) {
       if (r.day !== cur) {
         cur = r.day;
@@ -923,7 +894,9 @@
         ? [h('div', { class: 'dr-cell span2' }, pbs(r.both, false), duoItem(r.both))]
         : [h('div', { class: 'dr-cell' + (r.a.length ? '' : ' none') }, r.a.length ? r.a.map(duoItem) : h('span', { class: 'dr-none', 'aria-hidden': 'true', text: '–' })),
            h('div', { class: 'dr-cell' + (r.b.length ? '' : ' none') }, r.b.length ? r.b.map(duoItem) : h('span', { class: 'dr-none', 'aria-hidden': 'true', text: '–' }))];
-      sec.appendChild(h('div', { class: 'duo-row k-' + r.kind }, timeCell, cells));
+      var rowEl = h('div', { class: 'duo-row k-' + r.kind }, timeCell, cells);
+      if (!nowRowDone && days[r.day] === nowInfo.date && r.end > nowInfo.min) { sec.appendChild(nowMarkerEl(nowFor(sel))); rowEl.setAttribute('data-now', '1'); nowRowDone = true; }
+      sec.appendChild(rowEl);
     });
     return root;
   }
@@ -988,7 +961,6 @@
       else if (act === 'open') { var gs = window.getSelection && window.getSelection().toString(); if (gs && gs.trim()) return; openDetail(id, b); }
       else if (act === 'close') closeDetail();
       else if (act === 'sclose') closeSheet();
-      else if (act === 'legendoff') { store.set('uxr26.legendOff', '1'); render(); }
       else if (act === 'filters') openSheet('filters', b);
       else if (act === 'flow') { if (state.sheet) closeSheet(); openSheet('flow', b); }
       else if (act === 'who') openSheet('who', b);
@@ -1059,7 +1031,7 @@
   document.body.appendChild(nowFab);
   function updateNowFab() {
     var main = $('main'), el = document.querySelector('.now-line') || document.querySelector('.now-marker'), show = false, up = false;
-    if (el && !state.sheet && state.openId == null) { var r = el.getBoundingClientRect(), m = main.getBoundingClientRect(); if (r.bottom < m.top + 40) { show = true; up = true; } else if (r.top > m.bottom - 8) show = true; }
+    if (el && !state.sheet && state.openId == null && (state.view === 'grid' || state.view === 'list')) { var r = el.getBoundingClientRect(), m = main.getBoundingClientRect(); if (r.bottom < m.top + 40) { show = true; up = true; } else if (r.top > m.bottom - 8) show = true; }
     nowFab.hidden = !show;
     if (show && nowFab.getAttribute('data-up') !== (up ? '1' : '0')) { nowFab.setAttribute('data-up', up ? '1' : '0'); nowFab.replaceChildren(icon('now'), h('span', { text: (up ? '↑ ' : '↓ ') + t('now') })); }
     nowFab.setAttribute('aria-label', t('now') + ': ' + t('nowJump'));
