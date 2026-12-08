@@ -431,6 +431,11 @@
     for (var m = min; m < max; m += 60) axis.appendChild(h('span', { style: 'top:' + ((m - min) * PX) + 'px', text: C.hhmm(m) }));
     var body = h('div', { class: 'tt-body', style: 'height:' + H + 'px;--hr:' + (60 * PX) + 'px' });
     var bodyGrid = h('div', { class: 'tt-cols', style: 'grid-template-columns:' + cols });
+    C.busyIntervals(dayS, sel, day).forEach(function (iv) {   // 自分の予定が入っている時間: 全会場の行に、薄い単色(青)だけを敷く
+      if (iv[1] <= min || iv[0] >= max) return;
+      var a = Math.max(iv[0], min), b = Math.min(iv[1], max);
+      body.appendChild(h('div', { class: 'row-band', 'aria-hidden': 'true', style: 'top:' + ((a - min) * PX) + 'px;height:' + (Math.max(b - a, MIN_DUR) * PX) + 'px' }));
+    });
     bodyGrid.appendChild(axis);
     items.filter(function (s) { return s.ops && !s.room; }).forEach(function (s) {
       body.appendChild(h('div', { class: 'band band-all', style: 'top:' + ((s.start - min) * PX) + 'px;height:' + ((s.end - s.start) * PX) + 'px', 'aria-hidden': 'true' }, h('span', { text: title(s) + ' ' + fmtRange(s) })));

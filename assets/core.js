@@ -308,6 +308,14 @@
     var today = sorted.filter(function (s) { return s.date === info.date; }), first = today.filter(function (s) { return status[s.id] === 'future'; })[0];
     return { status: status, dividerBefore: first ? first.id : null, dividerAtEnd: !!(today.length && !first) };
   }
+  // 自分の予定が入っている時間(その日の選択した枠の時間を、重なり・隣り合いを合わせて区間にする)
+  function busyIntervals(sessions, ids, day) {
+    var set = ids instanceof Set ? ids : new Set(ids || []);
+    var list = sessions.filter(function (s) { return !s.ops && s.day === day && set.has(s.id); }).map(function (s) { return [s.start, s.end]; }).sort(function (a, b) { return a[0] - b[0] || a[1] - b[1]; });
+    var out = [];
+    list.forEach(function (x) { var l = out[out.length - 1]; if (l && x[0] <= l[1]) l[1] = Math.max(l[1], x[1]); else out.push([x[0], x[1]]); });
+    return out;
+  }
   // ヘッダーを畳むかの判断(下へ一定量で畳み、上へ少し戻すと出す。上端付近では常に出す)
   function headerStep(st, top, last) {
     var d = top - last, acc = (d > 0) === (st.acc > 0) ? st.acc + d : d, min = st.min;
@@ -319,5 +327,5 @@
   function hhmm(m) { return pad(Math.floor(m / 60)) + ':' + pad(m % 60); }
   return { KEY_SEL: KEY_SEL, KEY_PREF: KEY_PREF, TRAVEL_MIN: TRAVEL_MIN, safeStorage: safeStorage, loadSelection: loadSelection, saveSelection: saveSelection,
     loadPrefs: loadPrefs, savePrefs: savePrefs, encodeShare: encodeShare, decodeShare: decodeShare, overlap: overlap, analyze: analyze,
-    filterSessions: filterSessions, recsByDay: recsByDay, sortSessions: sortSessions, assignLanes: assignLanes, buildICS: buildICS, localStamp: localStamp, jstRange: jstRange, googleCalendarUrl: googleCalendarUrl, TZ: TZ, PEOPLE: PEOPLE, slotState: slotState, headerStep: headerStep, mineTimeline: mineTimeline, diffPeer: diffPeer, dayDiff: dayDiff, brusselsParts: brusselsParts, nowState: nowState, fmtUntil: fmtUntil, duoRows: duoRows, resolveSelection: resolveSelection, sanitizeIds: sanitizeIds, removedHits: removedHits, parseRoomKey: parseRoomKey, extractSecrets: extractSecrets, stripRoomKey: stripRoomKey, newRoomKey: newRoomKey, roomHash: roomHash, icsEscape: icsEscape, fold: fold, hhmm: hhmm };
+    filterSessions: filterSessions, recsByDay: recsByDay, sortSessions: sortSessions, assignLanes: assignLanes, buildICS: buildICS, localStamp: localStamp, jstRange: jstRange, googleCalendarUrl: googleCalendarUrl, TZ: TZ, PEOPLE: PEOPLE, slotState: slotState, headerStep: headerStep, busyIntervals: busyIntervals, mineTimeline: mineTimeline, diffPeer: diffPeer, dayDiff: dayDiff, brusselsParts: brusselsParts, nowState: nowState, fmtUntil: fmtUntil, duoRows: duoRows, resolveSelection: resolveSelection, sanitizeIds: sanitizeIds, removedHits: removedHits, parseRoomKey: parseRoomKey, extractSecrets: extractSecrets, stripRoomKey: stripRoomKey, newRoomKey: newRoomKey, roomHash: roomHash, icsEscape: icsEscape, fold: fold, hhmm: hhmm };
 });
